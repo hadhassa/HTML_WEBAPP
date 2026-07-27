@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Web Page</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#6a11cb,#2575fc);
+        }
+
+        .container{
+            background:white;
+            width:400px;
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .container:hover{
+            transform:translateY(-8px);
+        }
+
+        h1{
+            color:#2575fc;
+            margin-bottom:15px;
+        }
+
+        p{
+            color:#555;
+            line-height:1.6;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            background:#2575fc;
+            color:white;
+            border:none;
+            padding:12px 28px;
+            border-radius:30px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#6a11cb;
+            transform:scale(1.05);
+        }
+
+        footer{
+            margin-top:25px;
+            color:#777;
+            font-size:14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Welcome!</h1>
+
+    <p>
+        This is a beautiful HTML page created using
+        <strong>HTML + Internal CSS</strong>.
+        Everything is written in a single file.
+    </p>
+
+    <button class="btn" onclick="showMessage()">
+        Click Me
+    </button>
+
+    <footer>
+        Made with ❤️ using HTML & CSS
+    </footer>
+</div>
+
+<script>
+function showMessage(){
+    alert("Welcome to HTML, CSS, and JavaScript!");
+}
+</script>
+
+</body>
+</html>
